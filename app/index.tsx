@@ -2,71 +2,71 @@ import React from "react";
 import { SafeAreaView } from "react-native-safe-area-context";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { Alert, Button, View } from "react-native";
-import Ex01 from "@/components/Ex01";
-import Ex02 from "@/components/Ex02";
-import Ex03 from "@/components/Ex03";
-import Ex04 from "@/components/Ex04";
-import Ex05 from "@/components/Ex05";
-import Ex06 from "@/components/Ex06";
-import Ex07 from "@/components/Ex07";
-import Ex08 from "@/components/Ex08";
+import Ex01 from "@/components/Bt01";
+import Ex02 from "@/components/Bt02";
+import Ex03 from "@/components/Bt03";
+import Ex04 from "@/components/Bt04";
+import Ex05 from "@/components/Bt05";
+import Ex06 from "@/components/Bt06";
+import Ex07 from "@/components/Bt07";
+import Ex08 from "@/components/Bt08";
 
 const KEY_USERNAME = "username";
 const KEY_USER = "user";
 
 export default function index() {
-  //   const saveStringData = async (key: string, value: string) => {
-  //     try {
-  //       await AsyncStorage.setItem(key, value);
-  //       Alert.alert("Lưu dữ liệu thành công");
-  //     } catch (error) {
-  //       Alert.alert("Lưu dữ liệu không thành công");
-  //     }
-  //   };
+    const saveStringData = async (key: string, value: string) => {
+      try {
+        await AsyncStorage.setItem(key, value);
+        Alert.alert("Lưu dữ liệu thành công");
+      } catch (error) {
+        Alert.alert("Lưu dữ liệu không thành công");
+      }
+    };
 
-  //   const saveObjectData = async (
-  //     key: string,
-  //     value: { id: number; name: string; age: number }
-  //   ) => {
-  //     try {
-  //       const convertData = JSON.stringify(value);
-  //       await AsyncStorage.setItem(key, convertData);
-  //       Alert.alert("Lưu dữ liệu thành công");
-  //     } catch (error) {
-  //       Alert.alert("Lưu dữ liệu không thành công");
-  //     }
-  //   };
+    const saveObjectData = async (
+      key: string,
+      value: { id: number; name: string; age: number }
+    ) => {
+      try {
+        const convertData = JSON.stringify(value);
+        await AsyncStorage.setItem(key, convertData);
+        Alert.alert("Lưu dữ liệu thành công");
+      } catch (error) {
+        Alert.alert("Lưu dữ liệu không thành công");
+      }
+    };
 
-  //   const readStringData = async (key: string) => {
-  //     try {
-  //       const value = await AsyncStorage.getItem(key);
-  //       if (value !== null) {
-  //         console.log(`value : ${value}`);
-  //       } else {
-  //         Alert.alert(`Không có : ${key}`);
-  //       }
-  //     } catch (error) {
-  //       Alert.alert("Đọc dữ liệu không thành công");
-  //     }
-  //   };
+    const readStringData = async (key: string) => {
+      try {
+        const value = await AsyncStorage.getItem(key);
+        if (value !== null) {
+          console.log(`value : ${value}`);
+        } else {
+          Alert.alert(`Không có : ${key}`);
+        }
+      } catch (error) {
+        Alert.alert("Đọc dữ liệu không thành công");
+      }
+    };
 
-  //   const readObjectData = async (key: string) => {
-  //     try {
-  //       const value = await AsyncStorage.getItem(key);
-  //       if (value !== null) {
-  //         const parse = JSON.parse(value);
-  //         console.log(parse);
-  //       } else {
-  //         Alert.alert(`Không có : ${key}`);
-  //       }
-  //     } catch (error) {
-  //       Alert.alert("Đọc dữ liệu không thành công");
-  //     }
-  //   };
+    const readObjectData = async (key: string) => {
+      try {
+        const value = await AsyncStorage.getItem(key);
+        if (value !== null) {
+          const parse = JSON.parse(value);
+          console.log(parse);
+        } else {
+          Alert.alert(`Không có : ${key}`);
+        }
+      } catch (error) {
+        Alert.alert("Đọc dữ liệu không thành công");
+      }
+    };
 
   return (
     <SafeAreaView style={{ flex: 1 }}>
-      {/* <View>HoomScreen </View>
+      <View>HoomScreen </View>
       <Button
         title="Lưu dữ liệu dạng chuỗi"
         onPress={() => saveStringData(KEY_USERNAME, "Nguyễn Văn C")}
@@ -84,15 +84,15 @@ export default function index() {
       <Button
         title="Lấy dữ liệu object"
         onPress={() => readObjectData(KEY_USER)}
-      /> */}
-      {/* <Ex01 /> */}
-      {/* <Ex02 /> */}
-      {/* <Ex03 /> */}
-      {/* <Ex04 /> */}
-      {/* <Ex05 /> */}
+      />
+      <Ex01 />
+      <Ex02 />
+      <Ex03 />
+      <Ex04 />
+      <Ex05 />
       <Ex06 />
-      {/* <Ex07 /> */}
-      {/* <Ex08 /> */}
+      <Ex07 />
+      <Ex08 />
     </SafeAreaView>
   );
 }
