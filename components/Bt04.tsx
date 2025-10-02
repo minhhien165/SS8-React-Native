@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { View, Text, TextInput, Button, StyleSheet } from "react-native";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 
-export default function Ex04() {
+export default function Bt04() {
   const [name, setName] = useState("");
   const [savedName, setSavedName] = useState("");
 

@@ -4,7 +4,7 @@ import AsyncStorage from "@react-native-async-storage/async-storage";
 
 const USER_KEY = "user_data";
 
-export default function Ex08() {
+export default function Bt08() {
   const [user, setUser] = useState<any>(null);
 
   useEffect(() => {

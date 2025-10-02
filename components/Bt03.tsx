@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { View, Text, Button, StyleSheet } from "react-native";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 
-export default function Ex03() {
+export default function Bt03() {
   const [count, setCount] = useState(0);
 
   useEffect(() => {

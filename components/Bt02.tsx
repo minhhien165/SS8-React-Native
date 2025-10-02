@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { View, Text, Switch, StyleSheet } from "react-native";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 
-export default function Ex02() {
+export default function Bt02() {
   const [isDarkMode, setIsDarkMode] = useState(false);
 
   useEffect(() => {

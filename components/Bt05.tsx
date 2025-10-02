@@ -16,7 +16,7 @@ type Todo = {
   completed: boolean;
 };
 
-export default function Ex05() {
+export default function Bt05() {
   const [todos, setTodos] = useState<Todo[]>([]);
   const [text, setText] = useState("");
 

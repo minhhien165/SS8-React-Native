@@ -15,7 +15,7 @@ type Settings = {
   notificationsEnabled: boolean;
 };
 
-export default function Ex06() {
+export default function Bt06() {
   const [settings, setSettings] = useState<Settings>({
     username: "Guest",
     email: "",

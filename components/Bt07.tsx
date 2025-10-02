@@ -20,7 +20,7 @@ const products: Product[] = [
   { productId: "d4", name: "Chuột máy tính" },
 ];
 
-export default function Ex07() {
+export default function Bt07() {
   const [cart, setCart] = useState<CartItem[]>([]);
 
   useEffect(() => {
